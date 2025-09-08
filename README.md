@@ -1,2 +1,3 @@
 # NBA-system-alert
-<img width="1336" height="656" alt="image" src="https://github.com/user-attachments/assets/5fd67e13-2351-4035-9a86-2fb0d71ece2a" />
+<img width="772" height="511" alt="image" src="https://github.com/user-attachments/assets/6e772fb1-26f4-468a-b8bb-e83975e01812" />
+
